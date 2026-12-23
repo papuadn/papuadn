@@ -44,9 +44,7 @@ I started out in design and print, wandered into front-end development and never
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [papuadn/papuadn](https://github.com/papuadn/papuadn)
-
-🔒 Plus **578** contributions to private projects in the last 30 days.
+🔒 Mostly heads-down in private repos: **536** contributions to private projects in the last 30 days.
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tools of the trade
